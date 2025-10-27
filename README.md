@@ -2,7 +2,7 @@
 
 Eco Return is a web application that enables users to resell or donate returned items to people nearby, reducing waste and lowering carbon footprints. By connecting local communities, the app promotes sustainable shopping and supports a circular economy — giving returned products a second life instead of sending them to landfills.
 
-🔗 Live Demo: Eco Return App
+🔗 Live Demo: [Eco Return App](https://eco-return-d16c8cfd.base44.app/)
 
 ♻️ Key Features
 
