@@ -28,7 +28,7 @@ Hosting	Base44
 Version Control	Git + GitHub
 🚀 Getting Started
 1. Clone the repository
-git clone https://github.com/your-username/eco-return.git
+git clone https://github.com/fakepacifico/eco-return.git
 cd eco-return
 
 2. Install dependencies
