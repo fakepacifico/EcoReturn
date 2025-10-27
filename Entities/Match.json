@@ -1,0 +1,51 @@
+{
+  "name": "Match",
+  "type": "object",
+  "properties": {
+    "return_request_id": {
+      "type": "string",
+      "description": "ID of the return request"
+    },
+    "buyer_interest_id": {
+      "type": "string",
+      "description": "ID of the buyer interest"
+    },
+    "match_score": {
+      "type": "number",
+      "description": "Matching algorithm score (0-100)"
+    },
+    "estimated_distance_miles": {
+      "type": "number",
+      "description": "Estimated distance between returner and buyer"
+    },
+    "price_offered": {
+      "type": "number",
+      "description": "Price offered to buyer (discounted from original)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "rejected",
+        "completed"
+      ],
+      "default": "pending",
+      "description": "Status of the match"
+    },
+    "co2_saved_kg": {
+      "type": "number",
+      "description": "Estimated CO2 saved in kg"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes about the match"
+    }
+  },
+  "required": [
+    "return_request_id",
+    "buyer_interest_id",
+    "match_score",
+    "price_offered"
+  ]
+}

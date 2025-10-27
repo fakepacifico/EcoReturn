@@ -1,0 +1,77 @@
+{
+  "name": "BuyerInterest",
+  "type": "object",
+  "properties": {
+    "interested_categories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Categories the buyer is interested in"
+    },
+    "preferred_brands": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Preferred brands"
+    },
+    "max_price": {
+      "type": "number",
+      "description": "Maximum price willing to pay"
+    },
+    "preferred_condition": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Acceptable product conditions"
+    },
+    "location_city": {
+      "type": "string",
+      "description": "Buyer's city"
+    },
+    "location_state": {
+      "type": "string",
+      "description": "Buyer's state/province"
+    },
+    "location_zip": {
+      "type": "string",
+      "description": "Buyer's ZIP/Postal code"
+    },
+    "max_distance_miles": {
+      "type": "number",
+      "default": 50,
+      "description": "Maximum distance willing to travel/ship"
+    },
+    "buyer_name": {
+      "type": "string",
+      "description": "Buyer's name"
+    },
+    "buyer_email": {
+      "type": "string",
+      "description": "Buyer's email"
+    },
+    "buyer_phone": {
+      "type": "string",
+      "description": "Buyer's phone"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "matched",
+        "inactive"
+      ],
+      "default": "active",
+      "description": "Status of buyer interest"
+    }
+  },
+  "required": [
+    "interested_categories",
+    "max_price",
+    "location_city",
+    "location_zip",
+    "buyer_email"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "ReturnRequest",
+  "type": "object",
+  "properties": {
+    "product_name": {
+      "type": "string",
+      "description": "Name of the product being returned"
+    },
+    "product_category": {
+      "type": "string",
+      "enum": [
+        "Electronics",
+        "Clothing",
+        "Home & Garden",
+        "Books",
+        "Toys",
+        "Sports",
+        "Beauty",
+        "Other"
+      ],
+      "description": "Category of the product"
+    },
+    "brand": {
+      "type": "string",
+      "description": "Brand of the product"
+    },
+    "original_price": {
+      "type": "number",
+      "description": "Original purchase price"
+    },
+    "condition": {
+      "type": "string",
+      "enum": [
+        "Like New",
+        "Lightly Used",
+        "Good",
+        "Fair"
+      ],
+      "description": "Condition of the product"
+    },
+    "reason": {
+      "type": "string",
+      "description": "Reason for return"
+    },
+    "description": {
+      "type": "string",
+      "description": "Additional details about the product"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Product image URL"
+    },
+    "location_address": {
+      "type": "string",
+      "description": "Return location address"
+    },
+    "location_city": {
+      "type": "string",
+      "description": "City"
+    },
+    "location_state": {
+      "type": "string",
+      "description": "State/Province"
+    },
+    "location_zip": {
+      "type": "string",
+      "description": "ZIP/Postal code"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "matched",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Status of the return request"
+    },
+    "returner_name": {
+      "type": "string",
+      "description": "Name of person returning"
+    },
+    "returner_email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "returner_phone": {
+      "type": "string",
+      "description": "Contact phone"
+    }
+  },
+  "required": [
+    "product_name",
+    "product_category",
+    "original_price",
+    "condition",
+    "location_city",
+    "location_zip",
+    "returner_email"
+  ]
+}
